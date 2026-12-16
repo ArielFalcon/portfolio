@@ -92,6 +92,7 @@ interface Language {
 interface Project {
   name: string;
   isActive: boolean;
+  featured?: boolean;
   description: string;
   highlights: Highlights;
   url?: URL;

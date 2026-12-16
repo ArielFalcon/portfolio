@@ -568,7 +568,52 @@
         "Lizard": "ri:bar-chart-box-line",
         "Serena": "ri:robot-2-fill"
       },
-      "url": "https://qayaba.vercel.app/"
+      "url": "https://qayaba.vercel.app/",
+      "featured": true
+    },
+    {
+      "name": "ye-AST",
+      "isActive": true,
+      "featured": true,
+      "description": "Open-source MCP server that gives AI coding agents IDE-grade code intelligence. It answers structural questions (what a branch touches, who calls a function across related repositories, which screen or endpoint ends up running a line, whether a file is really dead) with deterministic, git-grounded facts that cite file and line. Published on npm as ye-ast-mcp and works with Claude Code, OpenCode and Codex.",
+      "highlights": [
+        {
+          "icon": "ri:shield-check-line",
+          "text": "Deterministic answers, no model inside: same repo, same result"
+        },
+        {
+          "icon": "ri:focus-3-line",
+          "text": "Change impact analysis: downstream callers and affected routes of a branch"
+        },
+        {
+          "icon": "ri:links-line",
+          "text": "Cross-repo call tracing to UI routes, HTTP endpoints, listeners and jobs"
+        },
+        {
+          "icon": "ri:file-search-line",
+          "text": "Every fact cites file and line; blind spots are reported, never empty"
+        },
+        {
+          "icon": "ri:lock-line",
+          "text": "Secure by default: untrusted mode reads git snapshots, runs no repo code, no network"
+        },
+        {
+          "icon": "ri:code-s-slash-line",
+          "text": "TypeScript and Java coverage: Angular routes, Spring endpoints, OpenAPI contracts"
+        }
+      ],
+      "github": "https://github.com/ArielFalcon/ye-ast",
+      "stack": {
+        "TypeScript": "simple-icons:typescript",
+        "NodeJS": "ri:nodejs-line",
+        "MCP": "ri:plug-line",
+        "Tree-sitter": "ri:node-tree",
+        "SQLite": "simple-icons:sqlite",
+        "Angular": "simple-icons:angular",
+        "Spring": "simple-icons:spring",
+        "npm": "simple-icons:npm"
+      },
+      "url": "https://arielfalcon.github.io/ye-ast/"
     },
     {
       "name": "CV Matching System",
@@ -626,61 +671,6 @@
         "Vercel": "simple-icons:vercel"
       },
       "url": "https://www.arielfalcon.me"
-    },
-    {
-      "name": "AI Web Scraper",
-      "isActive": false,
-      "description": "A web scraper that uses AI to extract data from websites. It's a tool to automate the data extraction process, using machine learning to identify and extract data from websites.",
-      "highlights": [
-        {
-          "icon": "ri:robot-2-line",
-          "text": "Simple script"
-        },
-        {
-          "icon": "ri:search-line",
-          "text": "Data Extraction"
-        },
-        {
-          "icon": "ri:global-line",
-          "text": "Web scraping"
-        }
-      ],
-      "stack": {
-        "Javascript": "simple-icons:javascript",
-        "Selenium": "simple-icons:selenium",
-        "ChromeDriver": "ri:chrome-fill",
-        "Groq": "ri:robot-2-fill"
-      },
-      "github": "https://github.com/ArielFalcon/ai_web_scrapper"
-    },
-    {
-      "name": "SpaceX Invaders",
-      "isActive": true,
-      "description": "A Space Invaders game with a retro look, made with Vue3 and TypeScript. It's a fun project to showcase my skills in Vue3 and TypeScript.",
-      "highlights": [
-        {
-          "icon": "ri:gamepad-line",
-          "text": "Space Invaders game"
-        },
-        {
-          "icon": "ri:space-ship-line",
-          "text": "Retro fun"
-        },
-        {
-          "icon": "ri:code-s-slash-line",
-          "text": "Vue3 + TypeScript"
-        }
-      ],
-      "stack": {
-        "Vue3": "ri:vuejs-line",
-        "TypeScript": "simple-icons:typescript",
-        "CSS": "simple-icons:css",
-        "Vite": "simple-icons:vite",
-        "PNPM": "simple-icons:pnpm",
-        "Netlify": "simple-icons:netlify"
-      },
-      "github": "https://github.com/ArielFalcon/spacex-invaders",
-      "url": "https://spacex-invaders.netlify.app/"
     }
   ]
 }
